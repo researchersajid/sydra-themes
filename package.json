@@ -1,0 +1,357 @@
+{
+  "name": "sydra-themes",
+  "displayName": "Sydra Themes",
+  "description": "50 beautiful themes for every language — 34 dark, 16 light, with a soft Dark Cute default and an easy live-preview switcher. One click, your colour.",
+  "version": "1.0.6",
+  "publisher": "researchersajid",
+  "author": {
+    "name": "Md. Sajedur Rahman",
+    "url": "https://github.com/researchersajid"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "keywords": [
+    "theme",
+    "color theme",
+    "dark",
+    "light",
+    "sydra",
+    "beautiful",
+    "theme switcher",
+    "live preview",
+    "dracula alternative",
+    "dark theme",
+    "light theme",
+    "cute dark",
+    "all languages",
+    "every language",
+    "50 themes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/researchersajid/sydra-themes.git"
+  },
+  "homepage": "https://sydra-lang.vercel.app",
+  "bugs": {
+    "url": "https://github.com/researchersajid/sydra-themes/issues"
+  },
+  "galleryBanner": {
+    "color": "#2B115C",
+    "theme": "dark"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "sydraThemes.switchTheme",
+        "title": "Switch Theme (Live Preview)",
+        "category": "Sydra Themes",
+        "icon": "$(paintcan)"
+      },
+      {
+        "command": "sydraThemes.nextTheme",
+        "title": "Next Theme",
+        "category": "Sydra Themes"
+      },
+      {
+        "command": "sydraThemes.previousTheme",
+        "title": "Previous Theme",
+        "category": "Sydra Themes"
+      },
+      {
+        "command": "sydraThemes.toggleDarkLight",
+        "title": "Toggle Dark / Light",
+        "category": "Sydra Themes"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "sydraThemes.switchTheme",
+        "key": "ctrl+alt+s",
+        "mac": "cmd+alt+s"
+      },
+      {
+        "command": "sydraThemes.nextTheme",
+        "key": "ctrl+alt+]",
+        "mac": "cmd+alt+]"
+      },
+      {
+        "command": "sydraThemes.previousTheme",
+        "key": "ctrl+alt+[",
+        "mac": "cmd+alt+["
+      }
+    ],
+    "configuration": {
+      "title": "Sydra Themes",
+      "properties": {
+        "sydraThemes.showStatusBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Sydra Themes switcher in the status bar. Click it to switch themes with live preview."
+        }
+      }
+    },
+    "themes": [
+      {
+        "label": "Sydra Dark Cute",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-dark-cute-color-theme.json"
+      },
+      {
+        "label": "Sydra Iris",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-iris-color-theme.json"
+      },
+      {
+        "label": "Sydra Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-midnight-color-theme.json"
+      },
+      {
+        "label": "Sydra Abyss",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-abyss-color-theme.json"
+      },
+      {
+        "label": "Sydra Ember",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-ember-color-theme.json"
+      },
+      {
+        "label": "Sydra Forest",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-forest-color-theme.json"
+      },
+      {
+        "label": "Sydra Ocean",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-ocean-color-theme.json"
+      },
+      {
+        "label": "Sydra Rose",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-rose-color-theme.json"
+      },
+      {
+        "label": "Sydra Royal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-royal-color-theme.json"
+      },
+      {
+        "label": "Sydra Carbon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-carbon-color-theme.json"
+      },
+      {
+        "label": "Sydra Neon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-neon-color-theme.json"
+      },
+      {
+        "label": "Sydra Dusk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-dusk-color-theme.json"
+      },
+      {
+        "label": "Sydra Glacier",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-glacier-color-theme.json"
+      },
+      {
+        "label": "Sydra Crimson",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-crimson-color-theme.json"
+      },
+      {
+        "label": "Sydra Amber",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-amber-color-theme.json"
+      },
+      {
+        "label": "Sydra Mint",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-mint-color-theme.json"
+      },
+      {
+        "label": "Sydra Lavender",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-lavender-color-theme.json"
+      },
+      {
+        "label": "Sydra Slate",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-slate-color-theme.json"
+      },
+      {
+        "label": "Sydra Volcano",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-volcano-color-theme.json"
+      },
+      {
+        "label": "Sydra Aurora",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-aurora-color-theme.json"
+      },
+      {
+        "label": "Sydra Coffee",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-coffee-color-theme.json"
+      },
+      {
+        "label": "Sydra Sakura Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-sakura-dark-color-theme.json"
+      },
+      {
+        "label": "Sydra Deep Sea",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-deep-sea-color-theme.json"
+      },
+      {
+        "label": "Sydra Graphite",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-graphite-color-theme.json"
+      },
+      {
+        "label": "Sydra Twilight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-twilight-color-theme.json"
+      },
+      {
+        "label": "Sydra Plum",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-plum-color-theme.json"
+      },
+      {
+        "label": "Sydra Matcha",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-matcha-color-theme.json"
+      },
+      {
+        "label": "Sydra Indigo",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-indigo-color-theme.json"
+      },
+      {
+        "label": "Sydra Coral",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-coral-color-theme.json"
+      },
+      {
+        "label": "Sydra Sapphire",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-sapphire-color-theme.json"
+      },
+      {
+        "label": "Sydra Jade",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-jade-color-theme.json"
+      },
+      {
+        "label": "Sydra Nebula",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-nebula-color-theme.json"
+      },
+      {
+        "label": "Sydra Pistachio",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-pistachio-color-theme.json"
+      },
+      {
+        "label": "Sydra Velvet",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sydra-velvet-color-theme.json"
+      },
+      {
+        "label": "Sydra Daylight",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-daylight-color-theme.json"
+      },
+      {
+        "label": "Sydra Paper",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-paper-color-theme.json"
+      },
+      {
+        "label": "Sydra Sky Light",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-sky-light-color-theme.json"
+      },
+      {
+        "label": "Sydra Blossom",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-blossom-color-theme.json"
+      },
+      {
+        "label": "Sydra Meadow",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-meadow-color-theme.json"
+      },
+      {
+        "label": "Sydra Sand",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-sand-color-theme.json"
+      },
+      {
+        "label": "Sydra Mist",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-mist-color-theme.json"
+      },
+      {
+        "label": "Sydra Peach",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-peach-color-theme.json"
+      },
+      {
+        "label": "Sydra Lilac",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-lilac-color-theme.json"
+      },
+      {
+        "label": "Sydra Aqua Light",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-aqua-light-color-theme.json"
+      },
+      {
+        "label": "Sydra Lemon",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-lemon-color-theme.json"
+      },
+      {
+        "label": "Sydra Porcelain",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-porcelain-color-theme.json"
+      },
+      {
+        "label": "Sydra Cream",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-cream-color-theme.json"
+      },
+      {
+        "label": "Sydra Mint Light",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-mint-light-color-theme.json"
+      },
+      {
+        "label": "Sydra Lavender Light",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-lavender-light-color-theme.json"
+      },
+      {
+        "label": "Sydra Rose Light",
+        "uiTheme": "vs",
+        "path": "./themes/sydra-rose-light-color-theme.json"
+      }
+    ]
+  }
+}
