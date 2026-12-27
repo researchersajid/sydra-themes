@@ -145,7 +145,7 @@ Sydra Themes is created and maintained by its owner:
 
 |  |
 | --- |
-| [<img src="https://github.com/researchersajid/sydra-themes/raw/HEAD/images/maintainer-clean.png" width="120" alt="Md. Sajedur Rahman" />](https://github.com/researchersajid) |
+| [<img src="https://github.com/researchersajid/sydra-themes/raw/HEAD/images/maintainer.png" width="120" alt="Md. Sajedur Rahman" />](https://github.com/researchersajid) |
 | **Md. Sajedur Rahman** |
 | Owner & creator of Sydra Themes and the [Sydra language](https://sydra-lang.vercel.app) |
 
