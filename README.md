@@ -1,4 +1,4 @@
-![Sydra Themes — 50 beautiful themes, 34 dark and 16 light, with live-preview switcher](https://github.com/researchersajid/sydra-themes/raw/HEAD/images/banner.png)
+<p align=center><img src=images/banner.png width=640 alt=Sydra></p>
 
 [![Get it on the VS Code Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-Install-7C3AED)](https://marketplace.visualstudio.com/items?itemName=researchersajid.sydra-themes)
 [![50 themes: 34 dark, 16 light](https://img.shields.io/badge/themes-50%20(34%20dark%20%2F%2016%20light)-A3E635)](https://github.com/researchersajid/sydra-themes)
